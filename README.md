@@ -41,4 +41,3 @@ Verified here
 - Script patches applied to the current downloaded 1.14.7-2026-11-30.2.zip with 0 warnings.
 - repair is idempotent: 0 changes, 0 warnings.
 - Install/uninstall/reinstall and the menu entry all work.
-One note from your last session: the launcher log has some own hunts: sync failed lines from Dauntless Forever's own PowerShell tooling. Hunts and town play still worked (a hunt was warmed and moved at 00:07), so I left that upstream code alone. If hosting your own hunts ever fails, tell me and I'll dig into that path separately.
