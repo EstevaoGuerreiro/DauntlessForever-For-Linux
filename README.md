@@ -11,6 +11,40 @@ Works with:
 It does **not** bundle or download game data. The official launcher still
 downloads Dauntless from its own servers.
 
+# Verification
+
+SHA-256 of `dauntless-forever-linux.sh`:
+
+```
+aeacf565ab01044d01f5cb2023119d236b1115dc24acfe40326be57fc024fd9b
+```
+
+## Linux / macOS
+
+```bash
+sha256sum dauntless-forever-linux.sh
+# macOS:
+shasum -a 256 dauntless-forever-linux.sh
+```
+
+## Windows (PowerShell)
+
+```powershell
+Get-FileHash .\dauntless-forever-linux.sh -Algorithm SHA256
+```
+
+Compare the output with the value above. If they match, the file is intact.
+If they do not match, do not run it — download it again.
+
+## Download and check in one step (Linux)
+
+```bash
+curl -LO https://github.com/EstevaoGuerreiro/DauntlessForever-For-Linux/main/dauntless-forever-linux.sh
+echo "aeacf565ab01044d01f5cb2023119d236b1115dc24acfe40326be57fc024fd9b  dauntless-forever-linux.sh" | sha256sum -c -
+```
+
+`dauntless-forever-linux.sh: OK` means the file matches.
+
 ## Usage
 
     chmod +x dauntless-forever-linux.sh
